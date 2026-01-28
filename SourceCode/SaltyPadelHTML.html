@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salty Padel</title>
+    <link rel="stylesheet" href="Style.css">
+    <script src="SaltyPadelJava.js" defer></script>
+</head>
+
+<body>
+    <!-- Header -->
+    <header id="site-header" class="bg-black">
+        <div class="header-left">
+            <img src="assets/logo-saltypadel.png" alt="Salty Padel Logo" class="logo">
+        </div>
+
+    <!-- Navigation -->
+    <nav id="main-nav"  class="header-nav" >
+        <button class="btn btn-nav" onclick="button_who_we_are()">Who we are</button>
+        <button class="btn btn-nav" onclick="button_what_we_do()">What we do</button>
+        <button class="btn btn-nav" onclick="button_past_events()">Past events</button>
+        <button class="btn btn-nav" onclick="button_upcoming_events()">Upcoming events</button>
+    </nav>
+
+    <nav id="who-are-we-nav" class="header-nav" style="display:none">
+        <button class="btn btn-nav" onclick="button_home()">Home</button>
+        <button class="btn btn-nav" onclick="button_what_we_do()">What we do</button>
+        <button class="btn btn-nav" onclick="button_past_events()">Past events</button>
+        <button class="btn btn-nav" onclick="button_upcoming_events()">Upcoming events</button>
+    </nav>
+
+    <nav id="what-we-do-nav" class="header-nav" style="display:none">
+        <button class="btn btn-nav" onclick="button_home()">Home</button>
+        <button class="btn btn-nav" onclick="button_who_we_are()">Who we are</button>
+        <button class="btn btn-nav" onclick="button_past_events()">Past events</button>
+        <button class="btn btn-nav" onclick="button_upcoming_events()">Upcoming events</button>
+    </nav>
+
+    <nav id="past-events-nav" class="header-nav" style="display:none">
+        <button class="btn btn-nav" onclick="button_home()">Home</button>
+        <button class="btn btn-nav" onclick="button_who_we_are()">Who we are</button>
+        <button class="btn btn-nav" onclick="button_what_we_do()">What we do</button>
+        <button class="btn btn-nav" onclick="button_upcoming_events()">Upcoming events</button>
+    </nav>
+
+    <nav id="upcoming-events-nav" class="header-nav"  style="display:none">
+        <button class="btn btn-nav" onclick="button_home()">Home</button>
+        <button class="btn btn-nav" onclick="button_who_we_are()">Who we are</button>
+        <button class="btn btn-nav" onclick="button_what_we_do()">What we do</button>
+        <button class="btn btn-nav" onclick="button_past_events()">Past events</button>
+    </nav>
+
+    <nav id="admin-log-off-nav"  style="display: none">
+        <button class="btn btn-nav" onclick="button_home()">Log off</button>
+    </nav>
+<!-- Brand title on RIGHT -->
+    <div class="header-right">
+        <span class="brand-title">Salty Padel</span>
+    </div>
+                <!-- Mobile Menu Toggle-->
+    <button class="mobile-menu-toggle" onclick="toggle_mobile_menu()">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+    </header>
+
+    <!-- Mobile Dropdown Menu -->
+<div id="mobile-dropdown" class="mobile-dropdown">
+    <button class="btn btn-nav-mobile" id="mobile-nav-home" onclick="button_home(); close_mobile_menu();">Home</button>
+    <button class="btn btn-nav-mobile" id="mobile-nav-who-we-are" onclick="button_who_we_are(); close_mobile_menu();">Who we are</button>
+    <button class="btn btn-nav-mobile" id="mobile-nav-what-we-do" onclick="button_what_we_do(); close_mobile_menu();">What we do</button>
+    <button class="btn btn-nav-mobile" id="mobile-nav-past-events" onclick="button_past_events(); close_mobile_menu();">Past events</button>
+    <button class="btn btn-nav-mobile" id="mobile-nav-upcoming-events" onclick="button_upcoming_events(); close_mobile_menu();">Upcoming events</button>
+</div>
+
+    <!-- Home Page -->
+    <div id="home_page">
+        <!-- Hero Section -->
+        <section id="hero" class="bg-yellow">
+            <p class="hero-subtitle">Grow your game. Join the movement.</p>
+            <h1 class="hero-title">Where energy, competition and community meet.</h1>
+            <div class="hero-buttons">
+                <button class="btn btn-hero">Join our WhatsApp group</button>
+                <button class="btn btn-hero">Check our shop</button>
+                <button class="btn btn-hero">Follow our Instagram</button>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="testimonials" class="bg-pink">
+            <h2 class="testimonials-title">Testimonials</h2>
+            <p class="testimonials-subtitle">Here's what people are saying</p>
+            <div class="testimonials-list">
+                <div class="testimonial-card">
+                    <p class="testimonial-text">testimonial 1</p>
+                    <div class="testimonial-author-block">
+                        <div class="testimonial-icon"></div>
+                        <div>
+                            <p class="testimonial-author">Author1</p>
+                            <p class="testimonial-role">AuthorRole1</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <p class="testimonial-text">testimonial 2</p>
+                    <div class="testimonial-author-block">
+                        <div class="testimonial-icon"></div>
+                        <div>
+                            <p class="testimonial-author">Author2</p>
+                            <p class="testimonial-role">AuthoreRole2</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <p class="testimonial-text">testimonial 3</p>
+                    <div class="testimonial-author-block">
+                        <div class="testimonial-icon"></div>
+                        <div>
+                            <p class="testimonial-author">Author3</p>
+                            <p class="testimonial-role">AuthorRole3.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Partners Section -->
+        <section id="partners" class="bg-pink">
+            <h2 class="partners-title">Our Proud Partners</h2>
+            <div class="partners-list">
+                <img src="assets/logo-thepadeldirectory.png" alt="The Padel Directory" class="partner-logo">
+                <img src="assets/logo-expresspadel.png" alt="Express Padel" class="partner-logo">
+                <img src="assets/logo-vx3.png" alt="VX3" class="partner-logo">
+            </div>
+        </section>
+    </div>
+
+    <!-- Who We Are Page -->
+    <div id="who_we_are" style="display:none">
+        <!-- Hero Section -->
+        <section id="hero" class="bg-yellow">
+            <h1>Meet the owner</h1>
+            <div class="who-intro">
+                <img src="assets/unknownface.png" class="unknownface" alt="Owner">
+                <p class="fade">
+                    A little paragraph introduction that gives a sense of what you do, who you are, where you’re from, and why you created this website. This is the most likely part of the page to be read in full. Who’s the person behind it, really? What
+                    do they like—and what are they like? Sections like this can go a little bit longer because it’s nice to learn more about what makes someone tick.
+                </p>
+            </div>
+        </section>
+
+        <main class="who-we-are-main">
+            <section class="story">
+                <img src="assets/story.png" class="image" alt="My Story">
+                <h2>My Story</h2>
+                <p class="fade">Phil's short story. When and why? SaltyPadel</p>
+            </section>
+
+            <section class="vision">
+                <img src="assets/vision.png" class="image" alt="My Vision">
+                <h2>My Vision</h2>
+                <p class="fade">Phil's words about his goals</p>
+            </section>
+        </main>
+    </div>
+
+    <!-- What We Do Page -->
+    <div id="what_we_do" style="display:none">
+        <!-- Hero Section -->
+        <section id="hero" class="bg-yellow">
+            <h1>What we do</h1>
+            <div class="what-we-do-image">
+                <img src="assets/what-we-do-placeholder.png" alt="SaltyPadel community">
+            </div>
+        </section>
+
+        <!-- Text containers -->
+        <section class="content-block">
+            <h2>The SaltyPadel Community</h2>
+            <p>
+                In the attraction, guests board vehicles called Time Rovers and are taken on a turbulent journey through the Cretaceous period, featuring prehistoric scenes populated with audio-animatronic dinosaurs. Originally named "Countdown to Extinction", the ride's
+                name was later changed to "Dinosaur" on May 1, 2000 to promote the Disney animated film of the same name, though the attraction and film's narratives do not merge beyond the use of the asteroid impact in the storyline. The film and ride
+                were produced at the same time, and this influenced many of the species selected for use in the attraction, particularly the Iguanodon and Carnotaurus. Early animation from the film was utilized in the pre-show to help the guests identify
+                the Iguanodon as the film's protagonist, Aladar.
+            </p>
+        </section>
+
+        <section class="content-block">
+            <h2>Tournaments</h2>
+            <p>
+                The park, which opened on June 1, 1989, is home to the world's largest outdoor wave pool. Its theme is the "Disney legend" of a typhoon that wreaked havoc upon a formerly pristine tropical paradise. Ships, fishing gear, and surfboards are strewn about
+                where the storm flung them. Its centerpiece is Miss Tilly, a shrimp boat impaled upon a mountain named "Mount Mayday" that erupts a 50-foot (15 m) geyser of water from its smokestack every half hour, right before the bells of the watch
+                sound on it. Its mascot is Lagoona Gator who is related to Blizzard Beach's Ice Gator.
+            </p>
+        </section>
+
+        <section class="quote-block">
+            <h1>"A large, hevily bolded quote for emphasis and breaking up content"</h1>
+            <div class="testimonial-card">
+                <div class="testimonial-author-block">
+                    <div class="testimonial-icon"></div>
+                    <div>
+                        <p class="testimonial-author">Full name</p>
+                        <p class="testimonial-role">Company role</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="content-block">
+            <h2>Partners</h2>
+            <p>
+                The original incarnation of the attraction opened at Disney's Hollywood Studios in 1994 and the Paris version opened in 2007. A similar attraction that dropped the Twilight Zone theme opened at Tokyo DisneySea in Japan in 2006. One version of the ride
+                opened at Disney California Adventure at Disneyland Resort in California in 2004, but was later replaced with Guardians of the Galaxy - Mission: BREAKOUT! in 2017. Opening to rave reviews and hailed as an instant classic upon release,
+                The Twilight Zone Tower of Terror has become one of the most popular Disney attractions ever made. Its popularity even spawned a 1997 TV film, becoming the first theme park ride to have a film adaptation.
+            </p>
+        </section>
+    </div>
+
+
+    <!-- Upcoming Events Page -->
+    <div id="upcoming_events" style="display:none">
+        <!-- Hero Section -->
+        <section id="hero" class="bg-yellow">
+            <h1>Upcoming events</h1>
+        </section>
+        <!-- Events -->
+        <main class="upcoming-events-main">
+            <section class="gallery">
+                <!-- Figure's can't be combined as one figcaption belongs to one figure -->
+                <figure class="gallery-item">
+                    <img src="assets/event-placeholder1.png" alt="Upcoming event 1">
+                    <figcaption>Event name - date - time - location</figcaption>
+                    <button class="ticket-btn">Get tickets</button>
+                </figure>
+
+                <figure class="gallery-item">
+                    <img src="assets/event-placeholder2.png" alt="Upcoming event 2">
+                    <figcaption>Event name - date - time - location</figcaption>
+                    <button class="ticket-btn">Get tickets</button>
+                </figure>
+
+                <figure class="gallery-item">
+                    <img src="assets/event-placeholder3.png" alt="Upcoming event 3">
+                    <figcaption>Event name - date - time - location</figcaption>
+                    <button class="ticket-btn">Get tickets</button>
+                </figure>
+
+                <figure class="gallery-item">
+                    <img src="assets/event-placeholder4.png" alt="Upcoming event 4">
+                    <figcaption>Event name - date - time - location</figcaption>
+                    <button class="ticket-btn">Get tickets</button>
+                </figure>
+            </section>
+        </main>
+    </div>
+
+    <!-- Past Events Page -->
+    <div id="past_events" style="display:none">
+        <!-- Hero Section -->
+        <section id="hero" class="bg-yellow">
+            <h1>Past Events Gallery</h1>
+        </section>
+        <main class="past-events-main">
+            <section class="gallery">
+                <!-- Figure's can't be combined as one figcaption belongs to one figure -->
+                <figure class="gallery-item">
+                    <img src="assets/event-placeholder4.png" alt="Past event 1">
+                    <figcaption>Event name - event date</figcaption>
+                </figure>
+
+                <figure class="gallery-item">
+                    <img src="assets/event-placeholder3.png" alt="Past event 2">
+                    <figcaption>Event name - event date</figcaption>
+                </figure>
+
+                <figure class="gallery-item">
+                    <img src="assets/event-placeholder2.png" alt="Past event 3">
+                    <figcaption>Event name - event date</figcaption>
+                </figure>
+
+                <figure class="gallery-item">
+                    <img src="assets/event-placeholder1.png" alt="Past event 4">
+                    <figcaption>Event name - event date</figcaption>
+                </figure>
+            </section>
+        </main>
+    </div>
+
+    <!-- Admin login page-->
+    <div id="login_page" style="display:none">
+        <div class="login-container">
+            <img src="assets/logo-saltypadel-white-bg.png" alt="Salty Padel logo" class="login-logo">
+            <h1>Admin login</h1>
+            <h3>Salty Padel</h3>
+
+            <div class="login-formatting">
+                <input type="text" id="admin_username" placeholder="Username:" class="input-field">
+                <p class="input-warning" id="warning1"> </p>
+
+                <input type="password" id="admin_password" placeholder="Password:" class="input-field">
+                <p class="input-warning" id="warning2"> </p>
+
+                <button class="btn btn-nav" onclick="button_verify_login()">Login</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Admin Home Page -->
+    <div id="admin_page" style="display:none">
+        <section id="hero_admin" class="bg-yellow">
+            <p class="hero-subtitle">Grow your game. Join the movement.</p>
+            <h1 class="admin-hero-title">Where energy, competition and community meet.</h1>
+                <button class="btn btn-hero">Change WhatsApp group</button>
+        </section>
+        <section id="management_buttons" class="bg-white">
+            <button class="btn btn-management" onclick="button_manage_testimonials()">Manage Testimonials</button>
+            <button class="btn btn-management" onclick="button_manage_past_events()">Manage Past Events</button>
+            <button class="btn btn-management" onclick="button_manage_upcoming_events()">Manage Upcoming Events</button>
+            <button class="btn btn-management" onclick="button_manage_partners()">Manage Partners</button>
+        </section>
+    </div>
+
+    <!-- Edit Home Page -->
+    <div id="edit_home_page" style="display:none">
+        <h1>Edit Home Page</h1>
+        <button class="btn btn-nav" onclick="button_home()">Back to Home</button>
+    </div>
+
+    <!-- Add New Event Page -->
+    <div id="add_new_event" style="display:none">
+        <h1>Add New Event</h1>
+        <button class="btn btn-nav" onclick="button_home()">Back to Home</button>
+    </div>
+
+    <!-- Footer -->
+    <footer id="site-footer" class="bg-black">
+        <div class="footer-left">
+            <img src="assets/logo-saltypadel.png" alt="Salty Padel Logo" class="logo-footer">
+            <span class="footer-brand">SaltyPadel</span>
+        </div>
+        <div class="footer-center">
+            <a href="https://www.instagram.com/saltypadel/" target="_blank">
+                <img src="assets/icon-instagram.png" alt="Instagram" class="footer-social-icon">
+            </a>
+        </div>
+        <div class="footer-right">
+            <button class="btn btn-admin" id="admin-login" onclick="button_admin_login()">Admin Login</button>
+        </div>
+    </footer>
+
+</body>
+
+</html>
