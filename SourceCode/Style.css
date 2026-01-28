@@ -1,0 +1,863 @@
+/* GLOBAL RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+
+/* COLOURS */
+
+.bg-black {
+    background-color: #000000;
+}
+
+.bg-yellow {
+    background-color: #F0FF70;
+}
+
+.bg-pink {
+    background-color: #FFF9FC;
+}
+
+.bg-white {
+    background-color: #FFFFFF;
+}
+
+
+/* HEADER */
+
+#site-header {
+    width: 100%;
+    height: 80px;
+    /* smaller height from Figma */
+    padding: 12px 16px;
+    display: flex;
+    align-items: center;
+    /* vertical centering */
+    justify-content: flex-start;
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.logo {
+    width: 60px;
+    height: 70px;
+}
+
+.brand-title {
+    color: #FFFFFF;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.2;
+    /* tighter line height for small text */
+}
+
+
+/*  NAVIGATION */
+
+#main-nav,
+#who-are-we-nav,
+#what-we-do-nav,
+#past-events-nav,
+#upcoming-events-nav,
+#admin-log-off-nav,
+#admin-home-nav {
+    height: 70px;
+    /* matches Figma */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 0 24px;
+    width: 100%;
+}
+
+.btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    border: none;
+    font-family: 'Inter', Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.btn-nav {
+    padding: 12px 24px;
+    min-width: 140px;
+    height: 48px;
+    border-radius: 999px;
+    background-color: #F0FF70;
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    color: #000000;
+    /* INNER SHADOW (Figma equivalent) */
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.2);
+    font-family: 'Inter', Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.btn-nav:hover {
+    filter: brightness(0.97);
+}
+
+#login_page .btn-nav {
+    background-color: #FFFFFF;
+    color: #000000;
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    box-shadow: none;
+}
+
+
+/* HERO SECTION */
+
+#hero {
+    width: 100%;
+    padding: 64px 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.hero-subtitle {
+    font-size: 16px;
+    margin-bottom: 16px;
+}
+
+.hero-title {
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: 24px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 16px;
+}
+
+.btn-hero {
+    padding: 16px 24px;
+    border-radius: 12px;
+    background-color: #FFFFFF;
+    border: 1px solid rgba(0, 0, 0, 0.15);
+}
+
+.btn-hero:hover {
+    background-color: #f5f5f5;
+}
+
+
+/* Make non-home page text align left */
+
+#who_we_are #hero,
+#upcoming_events #hero,
+#past_events #hero {
+    align-items: flex-start;
+    text-align: left;
+}
+
+
+/* TESTIMONIALS */
+
+#testimonials {
+    width: 100%;
+    padding: 64px 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.testimonials-title {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.testimonials-subtitle {
+    font-size: 16px;
+    margin-bottom: 24px;
+}
+
+.testimonials-list {
+    display: flex;
+    gap: 32px;
+    justify-content: center;
+}
+
+.testimonial-card {
+    width: 390px;
+    padding: 24px;
+    background-color: #FFFFFF;
+    border-radius: 16px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+}
+
+.testimonial-text {
+    font-size: 14px;
+    margin-bottom: 16px;
+}
+
+.testimonial-author-block {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.testimonial-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #E8F5E9;
+}
+
+.testimonial-author {
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.testimonial-role {
+    font-size: 12px;
+    color: #666666;
+}
+
+#what_we_do .testimonial-card {
+    margin: 40px auto;
+}
+
+
+/* PARTNERS*/
+
+#partners {
+    width: 100%;
+    padding: 40px 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.partners-title {
+    font-size: 16px;
+    margin-bottom: 24px;
+}
+
+.partners-list {
+    display: flex;
+    gap: 24px;
+    align-items: center;
+}
+
+.partner-logo {
+    width: 80px;
+    height: 60px;
+    object-fit: contain;
+}
+
+
+/* FOOTER */
+
+#site-footer {
+    width: 100%;
+    padding: 64px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-footer {
+    width: 60px;
+    height: 60px;
+}
+
+.footer-brand {
+    color: #FFFFFF;
+    font-size: 14px;
+}
+
+.footer-center {
+    display: flex;
+}
+
+.footer-social-icon {
+    width: 24px;
+    height: 24px;
+}
+
+.footer-right {
+    display: flex;
+}
+
+.btn-admin {
+    padding: 12px 24px;
+    border-radius: 24px;
+    background-color: transparent;
+    border: 1px solid #FFFFFF;
+    color: #FFFFFF;
+}
+
+.btn-admin:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+
+/* ========== PAGES (hidden by default) ========== */
+
+#who_we_are,
+#what_we_do,
+#upcoming_events,
+#past_events {
+    display: none;
+    padding: 0;
+    min-height: 50vh;
+}
+
+
+/* ============== Login page stuff ============== */
+
+.input-field {
+    padding: 12px 24px;
+    min-width: 140px;
+    height: 48px;
+    border-radius: 999px;
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.2);
+    font-family: 'Inter', Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.input-warning {
+    font-size: 16px;
+    color: red;
+}
+
+#login_page {
+    min-height: 100vh;
+    width: 100%;
+    background-color: #F0FF70;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#login_page .btn-nav {
+    width: 180px;
+    margin: 0 auto;
+    height: 42px;
+    padding: 0px 20px;
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    margin-top: 12px;
+}
+
+#login_page .btn-nav:hover {
+    background-color: #F0FF70;
+}
+
+.login-container {
+    background-color: #FFFFFF;
+    padding: 72px 56px 56px;
+    border-radius: 24px;
+    width: 100%;
+    max-width: 420px;
+    position: relative;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+    text-align: center;
+}
+
+.login-logo {
+    position: absolute;
+    top: 24px;
+    left: 24px;
+    width: 50px;
+    height: auto;
+}
+
+.login-card h1 {
+    margin-top: 24px;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.login-card h3 {
+    margin-bottom: 32px;
+    font-size: 16px;
+    font-weight: 400;
+    color: #444;
+}
+
+.login-formatting {
+    width: 100%;
+    gap: 12px;
+    align-items: stretch;
+}
+
+.login-formatting .btn {
+    width: 100%;
+}
+
+.login-formatting button {
+    margin-top: 8px;
+}
+
+#hero_admin {
+    width: 100%;
+    padding: 32px 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.admin-hero-title {
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+#management_buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    align-items: flex-start;
+    padding: 48px;
+    box-sizing: border-box;
+    align-items: center;
+}
+
+.btn-management {
+    padding: 12px 24px;
+    width: 280px;
+    max-width: 100%;
+    height: 48px;
+    border-radius: 12px;
+    background-color: #F0FF70;
+    border: 1px solid #000000;
+    color: #000000;
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.2);
+    font-family: 'Inter', Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+#edit_home_page,
+#add_new_event {
+    padding: 64px 24px;
+    min-height: 50vh;
+}
+
+@media (max-width: 480px) {
+    .login-card {
+        padding: 40px 24px 32px;
+        margin: 16px;
+    }
+    .login-logo {
+        width: 44px;
+    }
+}
+
+
+/* ============== Events stuff ============== */
+
+.page-banner {
+    padding: 32px 60px;
+}
+
+
+/* background supplied by .bg-yellow on the element */
+
+.page-banner h1 {
+    margin: 0;
+    font-size: 40px;
+    font-weight: 500;
+}
+
+.gallery {
+    padding: 30px 60px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 18px;
+    display: block;
+}
+
+.gallery-item {
+    display: flex;
+    flex-direction: column;
+}
+
+.gallery-item figcaption {
+    margin-top: 10px;
+    font-size: 14px;
+    color: #444;
+    text-align: center;
+    white-space: normal;
+}
+
+.ticket-btn {
+    margin-top: 12px;
+    align-self: center;
+    padding: 10px 18px;
+    font-size: 14px;
+    font-weight: 500;
+    border: none;
+    border-radius: 999px;
+    background-color: #F0FF70;
+    color: #000;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.ticket-btn:hover {
+    background-color: #F0FF70;
+}
+
+.join-page {
+    display: flex;
+    justify-content: center;
+    margin: 60px 0;
+}
+
+.join-page-animation {
+    background-color: #F0FF70;
+    border: none;
+    border-radius: 999px;
+    padding: 12px 28px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.join-page-animation:hover {
+    transform: scale(0.94);
+}
+
+@media (max-width: 700px) {
+    .gallery {
+        grid-template-columns: 1fr;
+        gap: 18px;
+        padding: 20px;
+    }
+    .page-banner {
+        padding: 20px;
+    }
+    .page-banner h1 {
+        font-size: 28px;
+    }
+}
+
+
+/* === Who We Are styles (adapted to site tokens) === */
+
+.who-we-are-main {
+    margin-top: 10px;
+    position: relative;
+    z-index: 1;
+    color: #000;
+    padding: 40px;
+}
+
+.who-intro {
+    text-align: left;
+    padding-bottom: 24px;
+}
+
+.unknownface {
+    width: 180px;
+    height: auto;
+    border-radius: 50%;
+    display: block;
+    margin: 0 auto 12px;
+}
+
+.image {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    margin: 20px 0;
+}
+
+.fade {
+    color: #00000075;
+}
+
+@media (max-width: 700px) {
+    .unknownface {
+        width: 120px;
+    }
+}
+
+
+/* what we do */
+
+.what-we-do-image {
+    margin-top: 32px;
+    display: flex;
+    justify-content: center;
+}
+
+.what-we-do-image img {
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    border-radius: 16px;
+}
+
+.content-block {
+    max-width: 800px;
+    padding: 32px;
+    margin: 40px auto;
+    text-align: left;
+}
+
+.content-block h2 {
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.content-block p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #444
+}
+
+.quote-block {
+    max-width: 800px;
+    padding: 32px;
+    margin: 40px auto;
+    text-align: center;
+}
+
+.quote-block h1 {
+    font-size: 40px;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+@media (max-width: 700px) {
+    .content-block {
+        padding: 24px;
+        margin: 24px 16px;
+    }
+}
+
+
+/* Manage testimonials */
+
+#manage_testimonials .gallery {
+    display: flex;
+    justify-content: center;
+    padding: 0;
+}
+
+#manage_testimonials .gallery img {
+    width: auto;
+    max-width: 100%;
+}
+
+#manage_testimonials .gallery-item {
+    padding: 24px 0;
+}
+
+.button-row {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin-top: 16px;
+}
+
+.testimonial-textbox {
+    width: 100%;
+    max-width: 420px;
+    min-height: 200px;
+    margin: 16px auto 0;
+    padding: 14px 16px;
+    font-family: 'Inter', Arial, sans-serid;
+    font-size: 15px;
+    line-height: 1.5;
+    border-radius: 12px;
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    resize: vertical;
+}
+
+.testimonial-action-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin: 20px auto 0;
+    width: 60%;
+    max-width: 420px;
+}
+
+/* ========================================
+MODAL SYSTEM
+   ======================================== */
+
+/* Modal overlay - dark background */
+.modal-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 1001;
+    align-items: center;
+    justify-content: center;
+}
+
+/* When modal is active */
+.modal-overlay.active {
+    display: flex;
+}
+
+/* Modal container - the popup box */
+.modal-container {
+    background-color: #FFFFFF;
+    border-radius: 16px;
+    padding: 24px;
+    max-width: 480px;
+    width: 90%;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+    z-index: 1002;
+    position: relative;
+}
+
+/* Prevent body scroll when modal is open */
+body.modal-open {
+    overflow: hidden;
+}
+
+/* Modal header */
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.modal-title {
+    font-size: 20px;
+    font-weight: 600;
+    color: #000000;
+}
+
+/* Close button (X) */
+.modal-close {
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    color: #666666;
+    padding: 0;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.modal-close:hover {
+    color: #000000;
+}
+
+/* Modal body */
+.modal-body {
+    margin-bottom: 24px;
+    font-size: 16px;
+    line-height: 1.5;
+    color: #333333;
+}
+
+/* Modal buttons container */
+.modal-actions {
+    display: flex;
+    gap: 12px;
+    justify-content: flex-end;
+}
+
+/* Primary button (yellow) */
+.modal-btn-primary {
+    background-color: #F0FF70;
+    color: #000000;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 999px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    min-width: 120px;
+    height: 44px;
+}
+
+.modal-btn-primary:hover {
+    background-color: #e0ef60;
+}
+
+/* Secondary button (white with border) */
+.modal-btn-secondary {
+    background-color: #FFFFFF;
+    color: #000000;
+    border: 1px solid #CCCCCC;
+    padding: 12px 24px;
+    border-radius: 999px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    min-width: 120px;
+    height: 44px;
+}
+
+.modal-btn-secondary:hover {
+    background-color: #F5F5F5;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+    .modal-container {
+        max-width: 360px;
+        padding: 20px;
+    }
+    
+    .modal-actions {
+        flex-direction: column;
+    }
+    
+    .modal-btn-primary,
+    .modal-btn-secondary {
+        width: 100%;
+    }
+}
