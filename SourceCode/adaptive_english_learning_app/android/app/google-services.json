@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1069676158053",
+    "project_id": "ael-auth",
+    "storage_bucket": "ael-auth.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1069676158053:android:0dad17b0c7bb57e73a7a8c",
+        "android_client_info": {
+          "package_name": "com.example.adaptive_english_learning_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB9b8LAHzb44Dft2O2Vq33zzio7mepxRbM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
